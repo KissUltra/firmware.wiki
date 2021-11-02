@@ -1,1 +1,1 @@
-Welcome to Kiss ULTRA WIKI!
+**[Wiki](https://github.com/KissUltra/wiki/wiki)** <br />
